@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Underscore to CamelCase Converter",
+  "version": "1.0.0",
+  "description": "Convert underscore naming to camelCase format",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Underscore to CamelCase"
+  }
+}

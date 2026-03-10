@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下划线转驼峰</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h2>下划线转驼峰</h2>
+        
+        <div class="input-group">
+            <label for="inputText">输入下划线命名：</label>
+            <input type="text" id="inputText" placeholder="例如：work_buddy">
+            <button id="convertBtn">转换</button>
+        </div>
+        
+        <div class="result-group">
+            <label for="outputText">驼峰命名结果：</label>
+            <div id="outputText" class="output">等待输入...</div>
+            <button id="copyBtn" class="copy-btn">复制结果</button>
+        </div>
+        
+        <div class="examples">
+            <h3>示例：</h3>
+            <ul>
+                <li><code>hello_world</code> → <code>helloWorld</code></li>
+                <li><code>my_variable_name</code> → <code>myVariableName</code></li>
+                <li><code>user_first_name</code> → <code>userFirstName</code></li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
